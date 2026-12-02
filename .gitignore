@@ -1,0 +1,14 @@
+# secrets
+.env
+# runtime output
+logs/
+*.jsonl
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# local captures (the demo pcap IS committed)
+*.pcapng
+captures/
