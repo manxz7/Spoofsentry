@@ -36,6 +36,23 @@ Live alerts from the VMware lab — four attack types detected on real traffic a
   <img src="docs/demo-alerts.png" alt="SpoofSentry console showing live ARP, DNS and SYN-scan detections" width="90%">
 </p>
 
+### Instant Telegram alerts
+
+Every detection is pushed to Telegram in real time for fast incident response — captured live in the lab:
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/telegram-syn.png" alt="Telegram alert: TCP SYN scan and flood"></td>
+    <td width="33%"><img src="docs/telegram-arp-icmp.png" alt="Telegram alert: ARP spoofing and ICMP redirect"></td>
+    <td width="33%"><img src="docs/telegram-dns.png" alt="Telegram alert: DNS spoofing and cache poisoning"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>TCP SYN scan &amp; flood</b></td>
+    <td align="center"><b>ARP spoofing &amp; ICMP redirect</b></td>
+    <td align="center"><b>DNS spoofing / cache poisoning</b></td>
+  </tr>
+</table>
+
 ## What it detects
 
 | Attack | MITRE ATT&CK | Detection technique | Severity |

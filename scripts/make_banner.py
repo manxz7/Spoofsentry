@@ -119,9 +119,10 @@ total_w = sum(widths) + gap * (len(chips) - 1)
 cxp = (CW - total_w) / 2
 cyp = uy + 90 * SCALE
 for c, w in zip(chips, widths):
+    # dark solid pill + bright white text + cyan border = high contrast, readable
     draw.rounded_rectangle([cxp, cyp, cxp + w, cyp + ch_h], radius=11 * SCALE,
-                           fill=(34, 211, 238, 20), outline=(34, 211, 238, 150), width=2 * SCALE)
-    draw.text((cxp + pad, cyp + 11 * SCALE), c, font=f_chip, fill=CYAN_SOFT)
+                           fill=(12, 26, 44, 255), outline=CYAN, width=2 * SCALE)
+    draw.text((cxp + pad, cyp + 11 * SCALE), c, font=f_chip, fill=WHITE)
     cxp += w + gap
 
 # footer tech stack (placed below the chip row)
