@@ -1,20 +1,40 @@
-# 🛡️ SpoofSentry
+<p align="center">
+  <img src="docs/cover-1600x900.png" alt="SpoofSentry — real-time DNS spoofing and MITM attack detection" width="100%">
+</p>
 
-### Real-time DNS Spoofing & MITM Attack Detection System
+<h1 align="center">SpoofSentry</h1>
+
+<p align="center">
+  <b>Real-time DNS spoofing &amp; man-in-the-middle attack detection for local networks</b>
+  <br>
+  Network Intrusion Detection System · Python · Scapy · Deep Packet Inspection · Telegram Alerting
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Scapy-2.5+-F7B500?logo=wireshark&logoColor=white" alt="Scapy">
+  <img src="https://img.shields.io/badge/Telegram-Bot_Alerts-26A5E4?logo=telegram&logoColor=white" alt="Telegram">
+  <img src="https://img.shields.io/badge/Tests-19_passing-3FCF8E?logo=pytest&logoColor=white" alt="Tests">
+  <img src="https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="CI">
+  <img src="https://img.shields.io/badge/License-MIT-8E75B2" alt="License">
+</p>
+
+---
 
 A lightweight, real-time **Network Intrusion Detection System (NIDS)** written in Python with Scapy.
 It performs stateful deep packet inspection to detect the attacks used to get *in the middle* of a LAN
 (ARP spoofing, ICMP redirects), the payoff attack (DNS spoofing), and reconnaissance (SYN scans and floods).
 Alerts are pushed instantly to **Telegram** for fast incident response.
 
-![tests](https://img.shields.io/badge/tests-19%20passing-brightgreen) ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+> New here? Start with **[docs/how-it-works.md](docs/how-it-works.md)** for a plain-language walkthrough of the detection engine, and **[docs/lab-setup.md](docs/lab-setup.md)** to reproduce the lab.
 
-> 📖 New here? Start with **[docs/how-it-works.md](docs/how-it-works.md)** for a plain-language walkthrough of the detection engine, and **[docs/lab-setup.md](docs/lab-setup.md)** to reproduce the lab.
+## Demo
 
-<!-- Add your screenshots to docs/ and uncomment:
-![Console alerts](docs/console_alerts.png)
-![Telegram alert](docs/telegram_alert.png)
--->
+Live alerts from the VMware lab — four attack types detected on real traffic and pushed to Telegram:
+
+<p align="center">
+  <img src="docs/demo-alerts.png" alt="SpoofSentry console showing live ARP, DNS and SYN-scan detections" width="90%">
+</p>
 
 ## What it detects
 
