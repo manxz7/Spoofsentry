@@ -106,6 +106,19 @@ conflicting responses** and correctly identified that the forged answer (the att
 arrived first and was the one the victim accepted — something naive transaction-ID matching
 cannot do reliably.
 
+## Framework alignment (NIST CSF · ISO 27001)
+
+SpoofSentry is primarily a **Detect** capability, with a **Respond** element through real-time alerting:
+
+| Capability | NIST CSF 2.0 | ISO/IEC 27001:2022 |
+|---|---|---|
+| Real-time network monitoring + detectors | DETECT | A.8.16 Monitoring · A.8.20 Networks security |
+| DNS spoofing / MITM detection | DETECT | A.8.21 Security of network services |
+| Severity-rated Telegram alerting | RESPOND | A.5.26 Incident response · A.5.24 Incident mgmt |
+
+Full mapping: **[docs/compliance-mapping.md](docs/compliance-mapping.md)**.
+A formal **Statement of Applicability** (Word, ISO 27001:2022 format): **[docs/SpoofSentry-Statement-of-Applicability.docx](docs/SpoofSentry-Statement-of-Applicability.docx)**.
+
 ## Quick start
 
 ```bash
